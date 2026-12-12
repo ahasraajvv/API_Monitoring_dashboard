@@ -1,0 +1,11 @@
+@ApiMonitor.Api_HostAddress = http://localhost:5063
+
+GET {{ApiMonitor.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{ApiMonitor.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
